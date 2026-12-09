@@ -24,7 +24,9 @@
     "entry": "load.cjs",
     "binaryPlatforms": {
       "linux-x64": "altbase_arbitrum.so",
-      "win32-x64": "altbase_arbitrum.dll"
+      "win32-x64": "altbase_arbitrum.dll",
+      "darwin-x64": "altbase_arbitrum.dylib",
+      "darwin-arm64": "altbase_arbitrum.dylib"
     }
   },
   "icon": "icon.png"
